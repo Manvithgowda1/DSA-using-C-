@@ -21,10 +21,6 @@ public:
         for(int i=0;i<nums.size();i++){
             m[nums[i]]++;
         }
-        // vector<pair<int, int>> vec(m.begin(), m.end());
-        // sort(vec.begin(),vec.end(), [](auto &a, auto &b){
-        //     return a.second>b.second;
-        // });
         int maxf=0;
         int ans;
         for(auto &x:m){
